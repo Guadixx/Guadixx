@@ -5,7 +5,7 @@
 
  📍  I'm based in Madrid, Spain
  
- 🖥️  Check my portfolio at https://guadalupedoudchitzkyportfolio.vercel.app/
+ 🖥️  Check my portfolio at https://guadalupe-porfolio-2026.vercel.app/
  
  📫  You can contact me at guadadoud@gmail.com
  
