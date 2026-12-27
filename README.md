@@ -1,6 +1,6 @@
 # Hi 👋🏻, I'm Guadalupe Doudchitzky Amadeo
 
-## 📲 Frontend developer & UX/UI designer
+## 📲 CRO Frontend developer
 
 
  📍  I'm based in Madrid, Spain
